@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="bg">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta
+      name="description"
+      content="Лично портфолио с данни на живо от публичния GitHub API."
+    >
+    <title>Теодора | Портфолио</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&display=swap"
+      rel="stylesheet"
+    >
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <header class="hero">
+      <nav class="navigation" aria-label="Основна навигация">
+        <a class="logo" href="#home">TD<span>.</span></a>
+        <a class="nav-link" href="#github">GitHub данни</a>
+      </nav>
+
+      <div class="hero-content" id="home">
+        <div class="hero-copy">
+          <p class="eyebrow">Здравей, аз съм Теодора</p>
+          <h1>Създавам модерни и полезни дигитални изживявания.</h1>
+          <p class="hero-description">
+            Интересувам се от уеб разработка, чист дизайн и технологии,
+            които решават реални проблеми.
+          </p>
+          <a class="button" href="#github">Виж данните на живо</a>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+          <span>&lt;/&gt;</span>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="about section">
+        <div class="section-heading">
+          <p class="eyebrow">За мен</p>
+          <h2>Любопитство, код и постоянен напредък.</h2>
+        </div>
+        <p>
+          Развивам уменията си в създаването на responsive уеб страници с
+          HTML, CSS и JavaScript. Харесва ми да превръщам идеи в ясни,
+          достъпни и приятни за използване продукти.
+        </p>
+      </section>
+
+      <section class="github-section section" id="github">
+        <div class="section-heading">
+          <p class="eyebrow">Публичен API</p>
+          <h2>Моят GitHub профил на живо</h2>
+          <p class="section-description">
+            Информацията се зарежда директно от GitHub API при всяко отваряне
+            на страницата.
+          </p>
+        </div>
+
+        <div
+          class="profile-card"
+          id="profile-card"
+          aria-live="polite"
+          aria-busy="true"
+        >
+          <div class="loading">
+            <span class="spinner" aria-hidden="true"></span>
+            <p>Зареждане на профила...</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>Създадено с HTML, CSS, JavaScript и GitHub API.</p>
+      <p>&copy; <span id="current-year"></span> Теодора</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
