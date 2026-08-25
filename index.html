@@ -20,7 +20,20 @@
     <header class="hero">
       <nav class="navigation" aria-label="Основна навигация">
         <a class="logo" href="#home">TD<span>.</span></a>
-        <a class="nav-link" href="#github">GitHub данни</a>
+        <div class="nav-actions">
+          <a class="nav-link" href="#github">GitHub профил</a>
+          <a class="nav-link" href="#projects">Проекти</a>
+          <a class="nav-link" href="#contact">Контакт</a>
+          <button
+            class="theme-toggle"
+            id="theme-toggle"
+            type="button"
+            aria-pressed="false"
+            aria-label="Включи светла тема"
+          >
+            <span aria-hidden="true">☀</span>
+          </button>
+        </div>
       </nav>
 
       <div class="hero-content" id="home">
@@ -74,6 +87,82 @@
             <p>Зареждане на профила...</p>
           </div>
         </div>
+      </section>
+
+      <section class="projects section" id="projects">
+        <div class="section-heading">
+          <p class="eyebrow">Последни проекти</p>
+          <h2>Моите GitHub хранилища</h2>
+          <p class="section-description">
+            Проектите се зареждат от GitHub API и се подреждат според последната
+            им актуализация.
+          </p>
+        </div>
+
+        <div
+          class="repositories-grid"
+          id="repositories-grid"
+          aria-live="polite"
+          aria-busy="true"
+        >
+          <div class="loading repositories-loading">
+            <span class="spinner" aria-hidden="true"></span>
+            <p>Зареждане на проектите...</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact section" id="contact">
+        <div class="section-heading">
+          <p class="eyebrow">Контакт</p>
+          <h2>Нека поговорим за следващата идея.</h2>
+          <p class="section-description">
+            Попълни формата и съобщението ще се отвори в приложението ти за
+            електронна поща.
+          </p>
+        </div>
+
+        <form class="contact-form" id="contact-form">
+          <label>
+            Име
+            <input
+              id="contact-name"
+              name="name"
+              type="text"
+              autocomplete="name"
+              required
+              maxlength="80"
+            >
+          </label>
+
+          <label>
+            Имейл
+            <input
+              id="contact-email"
+              name="email"
+              type="email"
+              autocomplete="email"
+              required
+              maxlength="120"
+            >
+          </label>
+
+          <label class="message-field">
+            Съобщение
+            <textarea
+              id="contact-message"
+              name="message"
+              rows="6"
+              required
+              maxlength="1500"
+            ></textarea>
+          </label>
+
+          <div class="form-footer">
+            <button class="button" type="submit">Изпрати съобщение</button>
+            <p class="form-status" id="form-status" aria-live="polite"></p>
+          </div>
+        </form>
       </section>
     </main>
 
