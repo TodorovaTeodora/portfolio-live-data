@@ -32,9 +32,8 @@ Responsive портфолио страница, която показва акт
 Отворете терминал в директорията на проекта:
 
 ```powershell
-cd C:\Users\todortsv\portfolio-live-data
+cd {projectpath}
 python -m http.server 8000
-```
 
 След това отворете:
 
@@ -42,19 +41,12 @@ http://localhost:8000
 
 Сървърът се спира с `Ctrl+C`.
 
-## Изисквания
-
-- Съвременен уеб браузър
-- Интернет връзка за зареждане на GitHub данните
-- Python, ако използвате локалния сървър
 
 ## API
 
 Данните се зареждат от:
 
-```text
 https://api.github.com/users/todorovateodora
-```
 
 ## Автор
 
